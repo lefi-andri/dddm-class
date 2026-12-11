@@ -1,0 +1,401 @@
+id_tender,tanggal_keputusan,jenis_pekerjaan,jenis_instansi,wilayah,hps_rp,pengalaman_sejenis_5th,kesesuaian_kualifikasi_persen,ketersediaan_personel_persen,estimasi_pesaing,waktu_persiapan_hari,rasio_rencana_penawaran_persen,estimasi_biaya_penawaran_rp,menang,nilai_kontrak_rp
+TND-2022-001,2022-01-04,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,235000000,4,92,100,5,9,94.4,5000000,1,221800000
+TND-2022-002,2022-01-13,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,1135000000,4,82,81,12,12,90.0,10500000,0,0
+TND-2022-003,2022-01-14,Konsultansi manajemen,Pemerintah provinsi,Jawa,1535000000,5,87,72,5,8,88.3,17000000,0,0
+TND-2022-004,2022-01-16,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,350000000,6,100,62,6,19,87.2,8500000,1,305200000
+TND-2022-005,2022-01-17,Konsultansi manajemen,Pemerintah provinsi,Jawa,855000000,9,98,81,8,10,89.1,12000000,1,761800000
+TND-2022-006,2022-01-23,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,895000000,3,73,71,9,16,94.8,12500000,0,0
+TND-2022-007,2022-01-24,Studi dan kajian,Kementerian/Lembaga,Jawa,510000000,6,92,70,6,20,84.6,7000000,1,431500000
+TND-2022-008,2022-02-05,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,390000000,10,95,68,10,15,85.0,9500000,1,331500000
+TND-2022-009,2022-02-06,Survei dan pemetaan,Kementerian/Lembaga,Jawa,100000000,5,93,63,7,11,92.0,5500000,0,0
+TND-2022-010,2022-02-10,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,715000000,8,85,77,8,13,80.6,9500000,1,576300000
+TND-2022-011,2022-02-10,Perencanaan teknis,Pemerintah provinsi,Maluku dan Papua,1000000000,3,100,62,7,12,87.6,14000000,1,876000000
+TND-2022-012,2022-02-14,Survei dan pemetaan,Kementerian/Lembaga,Jawa,485000000,4,87,83,10,10,84.4,7000000,0,0
+TND-2022-013,2022-02-17,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1375000000,2,92,72,12,12,87.4,14500000,1,1201800000
+TND-2022-014,2022-02-17,Studi dan kajian,Kementerian/Lembaga,Bali dan Nusa Tenggara,380000000,6,95,58,2,3,88.7,8500000,1,337100000
+TND-2022-015,2022-02-19,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1085000000,1,76,81,13,11,93.6,15000000,0,0
+TND-2022-016,2022-02-21,Studi dan kajian,Kementerian/Lembaga,Sulawesi,555000000,5,87,60,8,12,96.4,11500000,0,0
+TND-2022-017,2022-02-22,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,275000000,8,83,94,2,13,91.9,5000000,1,252700000
+TND-2022-018,2022-02-22,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,1605000000,0,84,70,13,5,90.3,17000000,0,0
+TND-2022-019,2022-02-27,Konsultansi manajemen,Kementerian/Lembaga,Jawa,300000000,9,76,73,12,3,95.6,5000000,0,0
+TND-2022-020,2022-03-05,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,210000000,5,87,65,4,8,85.1,4500000,0,0
+TND-2022-021,2022-03-13,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,1160000000,5,81,93,11,10,92.0,17000000,1,1067200000
+TND-2022-022,2022-03-21,Perencanaan teknis,Pemerintah provinsi,Jawa,365000000,2,96,69,11,8,87.4,4500000,1,319000000
+TND-2022-023,2022-03-23,Perencanaan teknis,Pemerintah kabupaten/kota,Kalimantan,700000000,5,97,95,5,13,90.5,11000000,0,0
+TND-2022-024,2022-03-25,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,290000000,3,88,72,4,16,91.1,6500000,1,264200000
+TND-2022-025,2022-03-25,Pengawasan teknis,Kementerian/Lembaga,Kalimantan,1400000000,3,88,91,8,16,89.9,20000000,0,0
+TND-2022-026,2022-03-29,Survei dan pemetaan,Pemerintah kabupaten/kota,Maluku dan Papua,1080000000,6,87,61,11,6,94.3,13000000,0,0
+TND-2022-027,2022-04-09,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,480000000,6,92,74,10,9,93.5,7000000,0,0
+TND-2022-028,2022-04-12,Studi dan kajian,Pemerintah provinsi,Sumatera,400000000,10,78,90,4,8,93.2,7500000,1,372800000
+TND-2022-029,2022-04-18,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,1790000000,4,77,69,8,13,93.2,15000000,0,0
+TND-2022-030,2022-04-21,Studi dan kajian,Pemerintah provinsi,Jawa,520000000,9,84,86,12,13,91.9,6000000,1,477900000
+TND-2022-031,2022-04-22,Studi dan kajian,Pemerintah provinsi,Sulawesi,260000000,7,85,78,8,3,84.8,5500000,0,0
+TND-2022-032,2022-04-23,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,140000000,1,79,72,5,4,91.7,4500000,1,128400000
+TND-2022-033,2022-04-23,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,230000000,2,67,60,10,19,91.8,7000000,0,0
+TND-2022-034,2022-04-25,Pengawasan teknis,Kementerian/Lembaga,Maluku dan Papua,1620000000,7,83,81,7,12,93.4,14500000,0,0
+TND-2022-035,2022-04-27,Pengawasan teknis,Pemerintah kabupaten/kota,Kalimantan,765000000,6,88,82,5,7,89.4,12000000,0,0
+TND-2022-036,2022-04-30,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,405000000,11,93,78,9,9,90.7,6000000,0,0
+TND-2022-037,2022-04-30,Konsultansi manajemen,Kementerian/Lembaga,Jawa,810000000,5,76,67,6,13,87.3,9000000,0,0
+TND-2022-038,2022-05-06,Perencanaan teknis,Pemerintah provinsi,Jawa,1130000000,3,84,66,9,15,89.7,13500000,0,0
+TND-2022-039,2022-05-06,Studi dan kajian,Kementerian/Lembaga,Sumatera,470000000,7,93,77,10,18,89.4,8500000,1,420200000
+TND-2022-040,2022-05-16,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,1195000000,5,80,79,9,13,93.3,17500000,0,0
+TND-2022-041,2022-05-17,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,185000000,3,100,92,10,5,84.6,3500000,1,156500000
+TND-2022-042,2022-05-19,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,705000000,4,86,44,9,15,87.8,8000000,1,619000000
+TND-2022-043,2022-05-21,Studi dan kajian,Pemerintah provinsi,Sumatera,330000000,5,76,57,9,20,85.8,9500000,0,0
+TND-2022-044,2022-05-23,Pengawasan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,585000000,0,83,59,8,15,86.7,12500000,0,0
+TND-2022-045,2022-05-23,Perencanaan teknis,Kementerian/Lembaga,Jawa,670000000,4,91,100,7,3,84.5,10500000,1,566200000
+TND-2022-046,2022-05-23,Konsultansi manajemen,Pemerintah provinsi,Kalimantan,880000000,3,76,67,7,12,86.9,13500000,0,0
+TND-2022-047,2022-05-29,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,830000000,4,93,89,8,3,87.9,10000000,1,729600000
+TND-2022-048,2022-05-31,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,1080000000,4,70,67,5,15,96.8,15000000,0,0
+TND-2022-049,2022-06-16,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,1060000000,9,100,55,9,8,88.8,15500000,1,941300000
+TND-2022-050,2022-06-22,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,230000000,4,71,91,2,12,88.3,7500000,0,0
+TND-2022-051,2022-06-24,Perencanaan teknis,Kementerian/Lembaga,Sumatera,510000000,2,83,72,10,10,84.1,7500000,0,0
+TND-2022-052,2022-06-26,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,1385000000,4,96,74,13,13,82.2,18500000,0,0
+TND-2022-053,2022-07-01,Pengawasan teknis,Pemerintah provinsi,Kalimantan,750000000,6,96,88,8,9,83.6,13000000,1,627000000
+TND-2022-054,2022-07-03,Perencanaan teknis,Pemerintah kabupaten/kota,Kalimantan,1220000000,1,93,87,11,8,86.0,11000000,0,0
+TND-2022-055,2022-07-05,Perencanaan teknis,Pemerintah provinsi,Jawa,815000000,5,83,99,11,9,87.0,12500000,1,709000000
+TND-2022-056,2022-07-06,Studi dan kajian,Kementerian/Lembaga,Sulawesi,225000000,8,85,90,5,8,89.0,5500000,1,200200000
+TND-2022-057,2022-07-09,Perencanaan teknis,Kementerian/Lembaga,Sumatera,955000000,1,79,76,8,7,86.1,15000000,0,0
+TND-2022-058,2022-07-13,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,1525000000,9,84,55,5,4,86.9,16000000,0,0
+TND-2022-059,2022-07-14,Konsultansi manajemen,Kementerian/Lembaga,Jawa,700000000,7,97,92,8,20,85.1,9000000,1,595700000
+TND-2022-060,2022-07-14,Konsultansi manajemen,Pemerintah provinsi,Jawa,245000000,2,95,77,3,14,86.5,7000000,0,0
+TND-2022-061,2022-07-14,Studi dan kajian,Kementerian/Lembaga,Jawa,1195000000,7,87,98,11,16,87.2,13500000,1,1042000000
+TND-2022-062,2022-08-03,Perencanaan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,355000000,9,86,57,11,10,88.9,7500000,1,315600000
+TND-2022-063,2022-08-05,Perencanaan teknis,Pemerintah provinsi,Maluku dan Papua,330000000,0,90,80,6,10,84.4,9500000,1,278500000
+TND-2022-064,2022-08-05,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,745000000,8,90,74,9,8,92.6,7000000,0,0
+TND-2022-065,2022-08-18,Studi dan kajian,Kementerian/Lembaga,Sulawesi,360000000,6,89,81,6,15,91.2,7000000,1,328300000
+TND-2022-066,2022-08-21,Konsultansi manajemen,Kementerian/Lembaga,Jawa,885000000,4,87,61,9,6,92.7,12500000,1,820400000
+TND-2022-067,2022-08-24,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,135000000,7,93,60,9,3,89.5,4000000,1,120800000
+TND-2022-068,2022-08-25,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,480000000,7,87,72,6,3,85.0,9000000,1,408000000
+TND-2022-069,2022-09-16,Perencanaan teknis,Kementerian/Lembaga,Jawa,685000000,7,95,70,6,19,96.4,8000000,1,660300000
+TND-2022-070,2022-10-01,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,625000000,4,85,82,6,18,89.0,12000000,0,0
+TND-2022-071,2022-10-02,Pengawasan teknis,Pemerintah provinsi,Sumatera,395000000,5,92,83,5,13,83.8,10000000,0,0
+TND-2022-072,2022-10-07,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,730000000,0,81,65,8,12,92.5,9000000,0,0
+TND-2022-073,2022-10-07,Pengawasan teknis,Kementerian/Lembaga,Kalimantan,580000000,3,92,72,3,10,88.3,7500000,0,0
+TND-2022-074,2022-10-10,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,410000000,9,92,70,6,14,87.0,9500000,1,356700000
+TND-2022-075,2022-10-13,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,565000000,6,94,75,8,12,86.5,8000000,0,0
+TND-2022-076,2022-10-15,Konsultansi manajemen,Kementerian/Lembaga,Sulawesi,610000000,2,83,63,9,13,85.7,11000000,0,0
+TND-2022-077,2022-10-23,Survei dan pemetaan,Kementerian/Lembaga,Sulawesi,175000000,2,84,72,9,10,91.1,6500000,0,0
+TND-2022-078,2022-10-29,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,1190000000,6,92,83,5,7,87.6,16500000,1,1042400000
+TND-2022-079,2022-10-30,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,1480000000,2,77,88,6,13,90.2,15500000,1,1335000000
+TND-2022-080,2022-11-05,Perencanaan teknis,Pemerintah provinsi,Jawa,2100000000,6,80,75,5,9,92.5,24000000,0,0
+TND-2022-081,2022-11-06,Perencanaan teknis,Pemerintah provinsi,Jawa,1475000000,4,78,81,11,7,90.6,15500000,0,0
+TND-2022-082,2022-11-08,Perencanaan teknis,Pemerintah provinsi,Sumatera,1870000000,7,93,78,8,8,88.0,24000000,0,0
+TND-2022-083,2022-11-13,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,1080000000,0,72,71,12,14,81.9,14000000,0,0
+TND-2022-084,2022-11-18,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,785000000,1,86,84,12,10,89.3,7500000,0,0
+TND-2022-085,2022-11-22,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,205000000,7,96,89,12,13,81.8,5500000,1,167700000
+TND-2022-086,2022-11-22,Studi dan kajian,Pemerintah provinsi,Jawa,745000000,7,83,74,10,7,91.0,11500000,0,0
+TND-2022-087,2022-11-24,Perencanaan teknis,Kementerian/Lembaga,Jawa,1860000000,6,76,82,11,6,82.7,19000000,0,0
+TND-2022-088,2022-11-24,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,205000000,7,92,90,7,13,93.5,5000000,0,0
+TND-2022-089,2022-11-28,Perencanaan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,2210000000,5,84,70,15,11,86.9,25500000,1,1920500000
+TND-2022-090,2022-11-29,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,770000000,6,94,83,8,13,82.8,11000000,1,637600000
+TND-2022-091,2022-12-05,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,360000000,6,96,69,6,6,92.0,4500000,0,0
+TND-2022-092,2022-12-10,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,595000000,4,72,48,8,13,89.9,11500000,0,0
+TND-2022-093,2022-12-13,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,165000000,5,83,79,3,10,83.7,5500000,1,138100000
+TND-2022-094,2022-12-16,Perencanaan teknis,Kementerian/Lembaga,Jawa,3630000000,6,83,73,10,9,84.7,39500000,1,3074600000
+TND-2022-095,2022-12-17,Studi dan kajian,Pemerintah provinsi,Bali dan Nusa Tenggara,445000000,8,87,83,3,18,91.6,11000000,1,407600000
+TND-2022-096,2022-12-19,Pengawasan teknis,Pemerintah provinsi,Sumatera,765000000,4,86,79,10,9,92.2,14000000,0,0
+TND-2022-097,2022-12-24,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,1280000000,7,89,58,6,14,89.3,16500000,0,0
+TND-2022-098,2022-12-26,Pengawasan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,545000000,6,80,69,5,16,89.0,11500000,0,0
+TND-2022-099,2022-12-26,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,465000000,7,90,89,6,19,94.5,8000000,1,439400000
+TND-2022-100,2022-12-27,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,835000000,3,70,69,11,6,94.1,11500000,0,0
+TND-2023-001,2023-01-14,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,440000000,5,98,68,12,11,81.1,9000000,0,0
+TND-2023-002,2023-01-15,Perencanaan teknis,Pemerintah provinsi,Jawa,550000000,6,87,88,6,9,90.6,7000000,0,0
+TND-2023-003,2023-01-16,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,775000000,4,89,91,7,15,88.4,11000000,0,0
+TND-2023-004,2023-01-22,Pengawasan teknis,Pemerintah provinsi,Sumatera,1975000000,5,98,62,10,7,84.8,17500000,0,0
+TND-2023-005,2023-01-24,Studi dan kajian,Pemerintah provinsi,Sulawesi,565000000,8,90,79,6,20,86.5,9000000,1,488700000
+TND-2023-006,2023-01-29,Studi dan kajian,Pemerintah provinsi,Jawa,400000000,6,82,75,6,10,95.5,6000000,0,0
+TND-2023-007,2023-02-03,Konsultansi manajemen,Pemerintah provinsi,Kalimantan,150000000,2,94,93,6,14,82.8,7000000,0,0
+TND-2023-008,2023-02-07,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,905000000,5,93,92,4,5,92.6,8500000,0,0
+TND-2023-009,2023-02-07,Studi dan kajian,Kementerian/Lembaga,Jawa,130000000,2,92,99,4,12,87.6,4000000,1,113900000
+TND-2023-010,2023-02-10,Pengawasan teknis,Pemerintah provinsi,Jawa,2010000000,7,82,94,9,5,87.1,16000000,0,0
+TND-2023-011,2023-02-11,Pengawasan teknis,Kementerian/Lembaga,Maluku dan Papua,730000000,6,100,71,11,20,86.1,10500000,1,628500000
+TND-2023-012,2023-02-14,Survei dan pemetaan,Pemerintah kabupaten/kota,Maluku dan Papua,565000000,7,87,96,6,16,88.8,8500000,1,501700000
+TND-2023-013,2023-02-17,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,480000000,5,100,58,7,17,90.3,9000000,1,433400000
+TND-2023-014,2023-03-04,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,970000000,7,97,73,5,3,93.4,11000000,0,0
+TND-2023-015,2023-03-05,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,585000000,12,82,64,10,24,85.0,12500000,1,497200000
+TND-2023-016,2023-03-06,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,405000000,6,94,64,8,14,91.3,6500000,1,369800000
+TND-2023-017,2023-03-06,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,710000000,8,78,83,5,18,92.1,9500000,1,653900000
+TND-2023-018,2023-03-07,Studi dan kajian,Kementerian/Lembaga,Kalimantan,930000000,8,91,74,6,6,90.9,10500000,1,845400000
+TND-2023-019,2023-03-08,Perencanaan teknis,Pemerintah kabupaten/kota,Kalimantan,590000000,6,86,69,7,14,90.7,11500000,0,0
+TND-2023-020,2023-03-08,Perencanaan teknis,Pemerintah provinsi,Kalimantan,495000000,3,86,50,11,15,88.5,10000000,1,438100000
+TND-2023-021,2023-03-13,Pengawasan teknis,Pemerintah provinsi,Sumatera,560000000,3,85,81,12,17,91.6,12000000,0,0
+TND-2023-022,2023-03-20,Studi dan kajian,Pemerintah provinsi,Sulawesi,680000000,7,95,56,8,11,88.2,13500000,0,0
+TND-2023-023,2023-03-20,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,290000000,6,67,68,5,17,88.8,8000000,0,0
+TND-2023-024,2023-03-24,Pengawasan teknis,Pemerintah provinsi,Kalimantan,815000000,3,76,72,8,8,89.9,10000000,0,0
+TND-2023-025,2023-03-26,Pengawasan teknis,Pemerintah provinsi,Sulawesi,650000000,4,100,75,7,14,85.1,12000000,1,553200000
+TND-2023-026,2023-03-28,Studi dan kajian,Kementerian/Lembaga,Sumatera,570000000,6,89,63,8,15,89.9,10000000,1,512400000
+TND-2023-027,2023-03-29,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,700000000,4,93,88,12,13,92.3,7500000,0,0
+TND-2023-028,2023-04-04,Pengawasan teknis,Pemerintah provinsi,Sumatera,2440000000,3,83,88,11,16,89.1,30500000,0,0
+TND-2023-029,2023-04-11,Konsultansi manajemen,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,4335000000,3,84,76,12,5,81.8,45000000,1,3546000000
+TND-2023-030,2023-04-13,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,750000000,8,92,55,5,10,91.5,13500000,1,686200000
+TND-2023-031,2023-04-18,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,170000000,6,100,55,5,7,92.4,4000000,0,0
+TND-2023-032,2023-04-26,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,350000000,9,87,72,9,15,93.8,6500000,1,328300000
+TND-2023-033,2023-05-02,Perencanaan teknis,Pemerintah provinsi,Sulawesi,750000000,4,81,91,2,8,85.4,9000000,0,0
+TND-2023-034,2023-05-06,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,885000000,3,100,81,13,9,89.4,14000000,0,0
+TND-2023-035,2023-05-09,Konsultansi manajemen,Kementerian/Lembaga,Sumatera,345000000,3,76,61,8,18,89.2,6500000,0,0
+TND-2023-036,2023-05-16,Studi dan kajian,Pemerintah kabupaten/kota,Kalimantan,275000000,5,74,72,7,17,86.1,8000000,0,0
+TND-2023-037,2023-05-21,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,1510000000,6,85,64,12,13,89.2,14500000,0,0
+TND-2023-038,2023-05-26,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1035000000,5,92,100,11,8,90.5,14500000,0,0
+TND-2023-039,2023-05-29,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,1480000000,4,79,83,10,13,96.6,16500000,0,0
+TND-2023-040,2023-06-04,Studi dan kajian,Pemerintah kabupaten/kota,Kalimantan,465000000,4,95,81,9,8,90.2,8000000,0,0
+TND-2023-041,2023-06-05,Studi dan kajian,Kementerian/Lembaga,Maluku dan Papua,445000000,8,88,68,4,18,91.8,11000000,1,408500000
+TND-2023-042,2023-06-05,Konsultansi manajemen,Pemerintah kabupaten/kota,Kalimantan,400000000,3,93,76,6,15,90.7,8500000,0,0
+TND-2023-043,2023-06-08,Perencanaan teknis,Kementerian/Lembaga,Jawa,245000000,3,93,73,10,21,93.4,8500000,1,228800000
+TND-2023-044,2023-06-12,Perencanaan teknis,Kementerian/Lembaga,Jawa,745000000,4,79,81,7,12,89.0,10500000,0,0
+TND-2023-045,2023-06-15,Studi dan kajian,Kementerian/Lembaga,Jawa,950000000,3,76,70,11,16,81.7,15000000,0,0
+TND-2023-046,2023-06-22,Studi dan kajian,Pemerintah provinsi,Maluku dan Papua,940000000,7,87,62,7,10,83.8,12000000,1,787700000
+TND-2023-047,2023-06-26,Pengawasan teknis,Pemerintah kabupaten/kota,Sumatera,1570000000,7,87,72,6,10,94.9,20500000,0,0
+TND-2023-048,2023-06-27,Pengawasan teknis,Kementerian/Lembaga,Kalimantan,3120000000,2,100,94,7,13,80.0,34000000,1,2496000000
+TND-2023-049,2023-07-04,Konsultansi manajemen,Pemerintah provinsi,Bali dan Nusa Tenggara,560000000,8,98,69,6,11,88.0,12000000,0,0
+TND-2023-050,2023-07-08,Survei dan pemetaan,Pemerintah provinsi,Jawa,200000000,2,75,74,4,10,83.7,5500000,0,0
+TND-2023-051,2023-07-23,Perencanaan teknis,Kementerian/Lembaga,Jawa,420000000,3,88,61,8,5,91.3,5500000,0,0
+TND-2023-052,2023-07-29,Konsultansi manajemen,Pemerintah kabupaten/kota,Kalimantan,355000000,9,97,90,10,11,86.9,8500000,1,308500000
+TND-2023-053,2023-07-30,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,530000000,5,83,76,3,14,89.7,10000000,1,475400000
+TND-2023-054,2023-08-02,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,660000000,8,83,65,5,20,83.6,12500000,1,551800000
+TND-2023-055,2023-08-10,Pengawasan teknis,Kementerian/Lembaga,Jawa,540000000,6,100,63,8,15,92.0,7000000,0,0
+TND-2023-056,2023-08-19,Survei dan pemetaan,Pemerintah kabupaten/kota,Sumatera,195000000,2,82,77,7,13,93.8,8500000,0,0
+TND-2023-057,2023-08-27,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,1575000000,5,89,77,7,11,93.9,13500000,0,0
+TND-2023-058,2023-08-28,Pengawasan teknis,Kementerian/Lembaga,Jawa,435000000,6,100,81,2,8,95.0,7500000,1,413200000
+TND-2023-059,2023-09-03,Survei dan pemetaan,Pemerintah provinsi,Jawa,655000000,9,91,78,14,8,87.0,9500000,1,569800000
+TND-2023-060,2023-09-05,Studi dan kajian,Kementerian/Lembaga,Jawa,355000000,5,81,73,7,8,88.1,8000000,0,0
+TND-2023-061,2023-09-10,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,720000000,7,85,70,3,13,83.0,11000000,1,597600000
+TND-2023-062,2023-09-12,Perencanaan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,295000000,4,84,100,2,21,88.9,10000000,1,262300000
+TND-2023-063,2023-09-15,Konsultansi manajemen,Pemerintah provinsi,Kalimantan,420000000,3,85,68,9,11,96.5,7500000,0,0
+TND-2023-064,2023-09-15,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,710000000,3,91,65,16,12,90.8,7500000,0,0
+TND-2023-065,2023-09-22,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,565000000,2,97,83,11,9,94.8,7000000,1,535600000
+TND-2023-066,2023-09-23,Perencanaan teknis,Kementerian/Lembaga,Jawa,2470000000,1,92,75,11,13,84.2,19000000,1,2079700000
+TND-2023-067,2023-09-23,Survei dan pemetaan,Kementerian/Lembaga,Sulawesi,485000000,6,89,74,8,9,85.5,9500000,0,0
+TND-2023-068,2023-09-27,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1175000000,3,93,73,10,15,93.4,14500000,0,0
+TND-2023-069,2023-10-01,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,645000000,2,84,76,6,22,91.9,14500000,0,0
+TND-2023-070,2023-10-07,Pengawasan teknis,Pemerintah provinsi,Maluku dan Papua,1130000000,5,82,56,14,10,90.5,12500000,1,1022600000
+TND-2023-071,2023-10-10,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,600000000,2,91,90,10,9,86.9,8500000,0,0
+TND-2023-072,2023-10-10,Pengawasan teknis,Pemerintah provinsi,Sumatera,3220000000,4,98,84,9,3,90.6,29500000,0,0
+TND-2023-073,2023-10-10,Pengawasan teknis,Pemerintah provinsi,Kalimantan,1355000000,3,74,93,15,3,88.0,17000000,0,0
+TND-2023-074,2023-10-11,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,345000000,7,88,59,11,15,86.0,8500000,1,296700000
+TND-2023-075,2023-10-16,Studi dan kajian,Kementerian/Lembaga,Sumatera,620000000,5,88,82,7,7,89.7,7500000,1,556100000
+TND-2023-076,2023-10-20,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,250000000,2,84,66,10,14,80.4,5000000,0,0
+TND-2023-077,2023-10-21,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,330000000,6,83,74,7,14,93.9,6000000,0,0
+TND-2023-078,2023-10-22,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,660000000,3,77,96,14,3,94.9,9500000,0,0
+TND-2023-079,2023-10-23,Studi dan kajian,Pemerintah provinsi,Jawa,445000000,10,93,100,12,17,86.1,9000000,1,383100000
+TND-2023-080,2023-10-25,Studi dan kajian,Kementerian/Lembaga,Sulawesi,150000000,11,75,89,7,16,86.1,7500000,1,129200000
+TND-2023-081,2023-10-28,Perencanaan teknis,Kementerian/Lembaga,Jawa,165000000,3,84,83,10,7,91.7,5500000,0,0
+TND-2023-082,2023-10-31,Studi dan kajian,Kementerian/Lembaga,Kalimantan,1495000000,8,100,82,9,14,89.0,17500000,1,1330600000
+TND-2023-083,2023-11-06,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,370000000,6,83,53,9,12,89.5,8000000,0,0
+TND-2023-084,2023-11-10,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,850000000,4,88,73,15,16,87.0,15000000,0,0
+TND-2023-085,2023-11-11,Perencanaan teknis,Kementerian/Lembaga,Jawa,315000000,6,82,95,8,14,91.5,5500000,1,288200000
+TND-2023-086,2023-11-13,Pengawasan teknis,Kementerian/Lembaga,Jawa,805000000,10,99,80,10,15,92.7,11500000,0,0
+TND-2023-087,2023-11-16,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,355000000,0,85,63,8,14,92.2,7000000,1,327300000
+TND-2023-088,2023-11-17,Survei dan pemetaan,Pemerintah provinsi,Sulawesi,100000000,2,83,100,7,11,91.8,7000000,0,0
+TND-2023-089,2023-11-18,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,310000000,6,77,79,7,8,79.8,7500000,0,0
+TND-2023-090,2023-11-22,Survei dan pemetaan,Pemerintah provinsi,Jawa,345000000,4,88,85,7,12,91.3,5500000,0,0
+TND-2023-091,2023-11-24,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,795000000,7,87,85,10,14,90.8,13000000,0,0
+TND-2023-092,2023-11-24,Studi dan kajian,Pemerintah kabupaten/kota,Kalimantan,210000000,0,86,86,6,10,87.7,8000000,0,0
+TND-2023-093,2023-11-25,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,1485000000,6,88,48,6,17,94.1,14000000,0,0
+TND-2023-094,2023-11-25,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,980000000,6,88,86,11,14,89.2,12500000,0,0
+TND-2023-095,2023-11-25,Survei dan pemetaan,Pemerintah kabupaten/kota,Sumatera,260000000,7,95,88,4,11,86.8,5500000,1,225700000
+TND-2023-096,2023-11-25,Survei dan pemetaan,Kementerian/Lembaga,Jawa,210000000,3,70,68,10,16,85.5,4500000,0,0
+TND-2023-097,2023-11-30,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,255000000,7,100,72,2,12,92.2,5000000,1,235100000
+TND-2023-098,2023-12-04,Studi dan kajian,Pemerintah provinsi,Jawa,230000000,7,86,71,9,12,88.6,6500000,1,203800000
+TND-2023-099,2023-12-15,Perencanaan teknis,Pemerintah provinsi,Kalimantan,275000000,7,100,66,10,12,93.5,6000000,0,0
+TND-2023-100,2023-12-30,Pengawasan teknis,Kementerian/Lembaga,Jawa,4500000000,5,79,67,13,4,84.7,45000000,0,0
+TND-2024-001,2024-01-07,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,360000000,4,85,49,10,7,91.5,7500000,0,0
+TND-2024-002,2024-01-11,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,870000000,6,85,73,10,10,90.0,8000000,0,0
+TND-2024-003,2024-01-18,Studi dan kajian,Pemerintah provinsi,Jawa,100000000,5,83,62,6,17,87.9,5500000,1,87900000
+TND-2024-004,2024-01-20,Konsultansi manajemen,Kementerian/Lembaga,Jawa,745000000,8,92,85,10,19,81.0,13500000,1,603400000
+TND-2024-005,2024-01-20,Perencanaan teknis,Kementerian/Lembaga,Jawa,1155000000,0,71,71,4,10,97.4,15500000,0,0
+TND-2024-006,2024-01-22,Pengawasan teknis,Pemerintah kabupaten/kota,Sumatera,1185000000,5,86,95,6,13,88.4,13000000,1,1047500000
+TND-2024-007,2024-01-26,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,360000000,9,98,81,5,11,91.0,5000000,0,0
+TND-2024-008,2024-02-04,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,405000000,5,84,59,2,14,86.9,7000000,0,0
+TND-2024-009,2024-02-10,Pengawasan teknis,Kementerian/Lembaga,Jawa,2660000000,0,77,100,8,10,86.7,21500000,0,0
+TND-2024-010,2024-02-10,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,1070000000,3,79,66,9,14,86.9,12000000,0,0
+TND-2024-011,2024-02-14,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,735000000,8,94,87,8,17,90.6,9000000,1,665900000
+TND-2024-012,2024-02-20,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,440000000,1,76,82,12,12,87.8,9000000,0,0
+TND-2024-013,2024-02-21,Pengawasan teknis,Kementerian/Lembaga,Jawa,1400000000,6,84,88,11,11,90.4,11500000,0,0
+TND-2024-014,2024-02-21,Pengawasan teknis,Pemerintah provinsi,Kalimantan,955000000,4,96,100,9,11,90.9,11000000,1,868100000
+TND-2024-015,2024-02-24,Perencanaan teknis,Kementerian/Lembaga,Kalimantan,1265000000,2,74,64,6,14,89.6,18500000,0,0
+TND-2024-016,2024-02-27,Studi dan kajian,Kementerian/Lembaga,Kalimantan,160000000,6,97,77,10,16,84.5,6500000,0,0
+TND-2024-017,2024-03-02,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,1410000000,1,75,93,2,9,92.2,12000000,0,0
+TND-2024-018,2024-03-05,Perencanaan teknis,Kementerian/Lembaga,Jawa,885000000,3,99,69,13,16,93.8,11000000,0,0
+TND-2024-019,2024-03-09,Studi dan kajian,Kementerian/Lembaga,Sulawesi,280000000,5,90,92,2,15,89.1,8500000,0,0
+TND-2024-020,2024-03-14,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,370000000,10,86,84,10,5,84.9,7000000,1,314100000
+TND-2024-021,2024-03-16,Studi dan kajian,Pemerintah kabupaten/kota,Maluku dan Papua,690000000,8,86,63,7,5,84.5,10500000,0,0
+TND-2024-022,2024-03-16,Survei dan pemetaan,Pemerintah provinsi,Sumatera,760000000,1,95,83,14,13,82.5,13000000,1,627000000
+TND-2024-023,2024-03-16,Survei dan pemetaan,Pemerintah kabupaten/kota,Sumatera,605000000,1,89,57,9,10,87.2,11500000,1,527600000
+TND-2024-024,2024-03-17,Survei dan pemetaan,Pemerintah provinsi,Jawa,350000000,2,85,65,6,16,83.9,6500000,0,0
+TND-2024-025,2024-03-26,Studi dan kajian,Pemerintah provinsi,Sumatera,180000000,3,100,76,6,11,89.6,6500000,0,0
+TND-2024-026,2024-03-29,Pengawasan teknis,Pemerintah kabupaten/kota,Sumatera,1375000000,1,76,96,11,3,85.6,16000000,0,0
+TND-2024-027,2024-03-29,Perencanaan teknis,Pemerintah provinsi,Jawa,485000000,5,78,72,9,17,86.2,10000000,1,418100000
+TND-2024-028,2024-04-08,Studi dan kajian,Kementerian/Lembaga,Sulawesi,265000000,3,86,72,4,6,95.0,6500000,0,0
+TND-2024-029,2024-04-13,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,1350000000,1,88,96,7,18,85.7,13000000,0,0
+TND-2024-030,2024-04-18,Pengawasan teknis,Pemerintah provinsi,Bali dan Nusa Tenggara,795000000,3,84,67,6,15,87.0,9500000,0,0
+TND-2024-031,2024-04-26,Survei dan pemetaan,Pemerintah provinsi,Sulawesi,380000000,4,77,78,10,10,83.1,9500000,0,0
+TND-2024-032,2024-04-30,Studi dan kajian,Pemerintah provinsi,Sumatera,1200000000,9,82,69,13,9,85.1,15000000,0,0
+TND-2024-033,2024-05-01,Perencanaan teknis,Kementerian/Lembaga,Jawa,650000000,6,91,84,2,11,86.9,7000000,1,564800000
+TND-2024-034,2024-05-12,Perencanaan teknis,Pemerintah provinsi,Sumatera,1170000000,3,88,95,6,16,90.8,16500000,1,1062400000
+TND-2024-035,2024-05-15,Perencanaan teknis,Pemerintah provinsi,Sulawesi,1545000000,5,99,73,6,5,85.5,14000000,1,1321000000
+TND-2024-036,2024-05-17,Survei dan pemetaan,Kementerian/Lembaga,Maluku dan Papua,470000000,3,92,79,8,15,89.2,9000000,0,0
+TND-2024-037,2024-05-21,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,1015000000,7,84,80,5,19,91.8,14500000,0,0
+TND-2024-038,2024-05-21,Studi dan kajian,Pemerintah provinsi,Jawa,105000000,5,84,66,4,24,85.7,6500000,0,0
+TND-2024-039,2024-05-23,Pengawasan teknis,Kementerian/Lembaga,Jawa,445000000,6,86,100,9,5,93.8,5000000,1,417400000
+TND-2024-040,2024-05-26,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,765000000,9,89,94,8,14,97.8,13500000,1,748200000
+TND-2024-041,2024-06-02,Pengawasan teknis,Kementerian/Lembaga,Sumatera,360000000,5,83,89,2,12,84.7,9500000,1,304900000
+TND-2024-042,2024-06-04,Konsultansi manajemen,Kementerian/Lembaga,Jawa,310000000,6,100,86,10,9,85.1,5500000,1,263800000
+TND-2024-043,2024-06-08,Studi dan kajian,Kementerian/Lembaga,Kalimantan,325000000,5,100,68,6,16,87.3,9500000,1,283700000
+TND-2024-044,2024-06-12,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,270000000,5,83,100,13,10,83.0,5000000,0,0
+TND-2024-045,2024-06-15,Studi dan kajian,Kementerian/Lembaga,Sumatera,345000000,7,93,75,3,15,97.4,10000000,1,336000000
+TND-2024-046,2024-06-18,Studi dan kajian,Kementerian/Lembaga,Kalimantan,485000000,7,90,40,4,10,94.4,7500000,1,457800000
+TND-2024-047,2024-06-21,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1285000000,4,90,81,12,9,94.2,15500000,0,0
+TND-2024-048,2024-06-25,Survei dan pemetaan,Kementerian/Lembaga,Jawa,1060000000,7,86,68,6,18,86.8,13000000,0,0
+TND-2024-049,2024-07-09,Perencanaan teknis,Kementerian/Lembaga,Sumatera,390000000,7,75,83,12,6,84.4,9000000,0,0
+TND-2024-050,2024-07-15,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,495000000,2,93,66,7,10,82.4,8000000,0,0
+TND-2024-051,2024-07-17,Studi dan kajian,Pemerintah provinsi,Jawa,630000000,8,100,52,6,17,94.2,12000000,1,593500000
+TND-2024-052,2024-07-21,Studi dan kajian,Kementerian/Lembaga,Kalimantan,495000000,7,76,95,9,11,87.9,11500000,0,0
+TND-2024-053,2024-07-21,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,510000000,3,93,80,7,12,99,8000000,0,0
+TND-2024-054,2024-07-22,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,1070000000,7,91,92,9,15,92.0,15000000,1,984400000
+TND-2024-055,2024-07-24,Perencanaan teknis,Pemerintah provinsi,Jawa,1090000000,1,78,68,10,17,92.9,10500000,0,0
+TND-2024-056,2024-07-25,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,1590000000,5,86,52,11,11,85.5,18000000,0,0
+TND-2024-057,2024-07-29,Perencanaan teknis,Kementerian/Lembaga,Sumatera,1655000000,3,86,64,3,10,88.1,17000000,0,0
+TND-2024-058,2024-07-31,Survei dan pemetaan,Pemerintah kabupaten/kota,Sulawesi,405000000,5,97,66,10,8,89.0,8500000,0,0
+TND-2024-059,2024-08-02,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,1420000000,0,91,72,6,17,87.3,20000000,0,0
+TND-2024-060,2024-08-04,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,155000000,8,94,73,4,8,89.0,5000000,1,138000000
+TND-2024-061,2024-08-10,Pengawasan teknis,Pemerintah provinsi,Jawa,890000000,2,90,75,12,6,86.8,13000000,0,0
+TND-2024-062,2024-08-17,Pengawasan teknis,Kementerian/Lembaga,Sumatera,205000000,6,77,65,6,14,90.3,6000000,0,0
+TND-2024-063,2024-08-22,Survei dan pemetaan,Kementerian/Lembaga,Sumatera,1735000000,2,77,88,10,6,83.6,22000000,0,0
+TND-2024-064,2024-08-30,Studi dan kajian,Pemerintah provinsi,Sumatera,325000000,6,84,100,12,15,91.1,6000000,0,0
+TND-2024-065,2024-08-31,Survei dan pemetaan,Pemerintah provinsi,Jawa,670000000,3,76,70,6,4,80.0,6500000,0,0
+TND-2024-066,2024-08-31,Perencanaan teknis,Kementerian/Lembaga,Jawa,920000000,7,80,70,5,20,90.5,12000000,1,832600000
+TND-2024-067,2024-09-05,Studi dan kajian,Kementerian/Lembaga,Sumatera,515000000,5,91,66,8,3,87.3,7000000,0,0
+TND-2024-068,2024-09-08,Studi dan kajian,Pemerintah provinsi,Sulawesi,3185000000,7,96,65,10,17,89.7,35000000,0,0
+TND-2024-069,2024-09-14,Perencanaan teknis,Pemerintah provinsi,Sumatera,1015000000,4,95,76,6,9,88.2,11500000,1,895200000
+TND-2024-070,2024-09-21,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,705000000,8,91,86,9,21,90.9,12000000,1,640800000
+TND-2024-071,2024-09-23,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,365000000,10,83,67,7,15,95.2,8500000,1,347500000
+TND-2024-072,2024-09-24,Pengawasan teknis,Pemerintah provinsi,Bali dan Nusa Tenggara,450000000,7,99,59,6,13,85.5,6500000,0,0
+TND-2024-073,2024-10-01,Perencanaan teknis,Kementerian/Lembaga,Jawa,1230000000,4,93,88,8,14,92.8,13500000,1,1141400000
+TND-2024-074,2024-10-09,Perencanaan teknis,Pemerintah kabupaten/kota,Maluku dan Papua,2290000000,2,82,53,4,9,91.4,26500000,0,0
+TND-2024-075,2024-10-11,Studi dan kajian,Pemerintah provinsi,Jawa,1475000000,4,86,66,9,13,88.0,12500000,1,1298000000
+TND-2024-076,2024-10-15,Konsultansi manajemen,Kementerian/Lembaga,Kalimantan,330000000,6,75,68,6,16,85.4,8500000,0,0
+TND-2024-077,2024-10-17,Pengawasan teknis,Pemerintah provinsi,Maluku dan Papua,700000000,0,82,71,9,8,86.1,13000000,0,0
+TND-2024-078,2024-10-19,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,580000000,2,78,59,6,9,94.3,10000000,0,0
+TND-2024-079,2024-10-19,Pengawasan teknis,Pemerintah provinsi,Jawa,1570000000,5,94,75,4,13,92.9,13000000,1,1458500000
+TND-2024-080,2024-10-19,Konsultansi manajemen,Pemerintah provinsi,Maluku dan Papua,155000000,3,100,91,5,14,88.7,5500000,1,137500000
+TND-2024-081,2024-10-25,Studi dan kajian,Kementerian/Lembaga,Jawa,340000000,9,88,97,13,6,87.7,5500000,1,298200000
+TND-2024-082,2024-10-27,Pengawasan teknis,Pemerintah provinsi,Bali dan Nusa Tenggara,975000000,0,89,82,7,14,93.9,15000000,1,915500000
+TND-2024-083,2024-10-28,Perencanaan teknis,Pemerintah provinsi,Kalimantan,725000000,3,99,81,5,14,84.2,9500000,1,610400000
+TND-2024-084,2024-10-31,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,355000000,3,79,65,9,5,87.9,7500000,0,0
+TND-2024-085,2024-11-07,Studi dan kajian,Kementerian/Lembaga,Jawa,410000000,5,79,73,9,13,88.8,9000000,0,0
+TND-2024-086,2024-11-07,Studi dan kajian,Kementerian/Lembaga,Jawa,260000000,7,92,61,4,18,90.6,7500000,1,235600000
+TND-2024-087,2024-11-12,Studi dan kajian,Pemerintah provinsi,Sumatera,285000000,13,98,73,4,16,88.5,10000000,1,252200000
+TND-2024-088,2024-11-13,Pengawasan teknis,Kementerian/Lembaga,Jawa,245000000,8,91,60,10,16,87.9,4500000,0,0
+TND-2024-089,2024-11-15,Survei dan pemetaan,Kementerian/Lembaga,Jawa,410000000,5,100,59,6,11,86.9,8000000,0,0
+TND-2024-090,2024-11-17,Perencanaan teknis,Pemerintah kabupaten/kota,Kalimantan,350000000,7,96,89,10,16,86.9,9000000,1,304200000
+TND-2024-091,2024-12-01,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,215000000,4,89,72,3,6,87.8,5000000,0,0
+TND-2024-092,2024-12-12,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,225000000,4,73,84,4,11,89.8,7500000,0,0
+TND-2024-093,2024-12-14,Pengawasan teknis,Pemerintah provinsi,Sumatera,810000000,9,89,83,13,12,86.7,10500000,1,702300000
+TND-2024-094,2024-12-15,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,580000000,6,100,80,6,16,85.2,8000000,1,494200000
+TND-2024-095,2024-12-16,Konsultansi manajemen,Kementerian/Lembaga,Bali dan Nusa Tenggara,1005000000,3,80,75,2,16,82.6,10500000,0,0
+TND-2024-096,2024-12-19,Konsultansi manajemen,Kementerian/Lembaga,Jawa,510000000,2,86,89,10,19,80.2,9000000,0,0
+TND-2024-097,2024-12-21,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,960000000,3,88,80,5,5,88.8,12500000,0,0
+TND-2024-098,2024-12-22,Pengawasan teknis,Pemerintah kabupaten/kota,Sulawesi,765000000,1,87,66,9,18,85.4,13500000,0,0
+TND-2024-099,2024-12-24,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,365000000,6,89,77,7,15,88.7,6500000,0,0
+TND-2024-100,2024-12-31,Survei dan pemetaan,Pemerintah provinsi,Sumatera,380000000,0,78,78,7,22,89.0,8500000,0,0
+TND-2025-001,2025-01-06,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,695000000,9,96,80,11,12,81.2,7500000,0,0
+TND-2025-002,2025-01-20,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,640000000,7,88,77,9,18,90.4,8500000,1,578600000
+TND-2025-003,2025-01-22,Konsultansi manajemen,Kementerian/Lembaga,Kalimantan,605000000,5,94,80,4,19,90.9,8000000,0,0
+TND-2025-004,2025-01-26,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,3215000000,6,90,89,11,12,85.8,30500000,1,2758500000
+TND-2025-005,2025-01-26,Perencanaan teknis,Pemerintah provinsi,Bali dan Nusa Tenggara,790000000,3,89,69,11,9,86.9,14000000,0,0
+TND-2025-006,2025-01-28,Konsultansi manajemen,Pemerintah kabupaten/kota,Sulawesi,375000000,4,96,65,10,15,94.3,9000000,1,353600000
+TND-2025-007,2025-01-29,Studi dan kajian,Kementerian/Lembaga,Maluku dan Papua,890000000,4,86,86,11,15,81.4,11500000,1,724500000
+TND-2025-008,2025-02-06,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,220000000,2,89,74,5,21,88.0,8000000,0,0
+TND-2025-009,2025-02-09,Perencanaan teknis,Pemerintah provinsi,Bali dan Nusa Tenggara,240000000,6,92,77,3,11,94.1,6000000,1,225800000
+TND-2025-010,2025-02-10,Pengawasan teknis,Pemerintah provinsi,Sumatera,1500000000,8,80,94,8,12,89.4,20000000,1,1341000000
+TND-2025-011,2025-02-12,Studi dan kajian,Pemerintah provinsi,Kalimantan,445000000,4,89,73,8,12,85.1,8000000,0,0
+TND-2025-012,2025-02-13,Pengawasan teknis,Pemerintah kabupaten/kota,Sulawesi,1045000000,2,86,73,12,12,83.8,14000000,0,0
+TND-2025-013,2025-02-15,Pengawasan teknis,Kementerian/Lembaga,Jawa,850000000,6,81,60,11,18,90.6,9000000,0,0
+TND-2025-014,2025-02-16,Studi dan kajian,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,580000000,3,79,83,10,18,88.4,10500000,1,512700000
+TND-2025-015,2025-02-18,Pengawasan teknis,Pemerintah kabupaten/kota,Sulawesi,1320000000,7,96,66,12,5,93.7,15000000,0,0
+TND-2025-016,2025-02-27,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,615000000,4,90,70,7,7,86.5,9000000,0,0
+TND-2025-017,2025-03-03,Studi dan kajian,Kementerian/Lembaga,Jawa,540000000,1,88,75,8,15,87.0,9000000,1,469800000
+TND-2025-018,2025-03-08,Pengawasan teknis,Kementerian/Lembaga,Sumatera,1350000000,5,89,72,12,18,96.6,18500000,0,0
+TND-2025-019,2025-03-09,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,670000000,3,76,70,5,13,86.6,9000000,0,0
+TND-2025-020,2025-03-11,Perencanaan teknis,Pemerintah provinsi,Jawa,325000000,2,79,73,11,18,88.3,7000000,0,0
+TND-2025-021,2025-03-17,Pengawasan teknis,Kementerian/Lembaga,Kalimantan,945000000,11,85,72,13,10,93.5,16000000,0,0
+TND-2025-022,2025-03-18,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,300000000,6,83,41,8,12,87.6,9000000,0,0
+TND-2025-023,2025-03-20,Survei dan pemetaan,Pemerintah provinsi,Jawa,420000000,6,89,71,13,10,93.4,6500000,0,0
+TND-2025-024,2025-03-30,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,290000000,5,82,93,12,8,86.2,6000000,0,0
+TND-2025-025,2025-04-08,Pengawasan teknis,Pemerintah provinsi,Sulawesi,690000000,6,83,74,6,9,88.4,11500000,1,610000000
+TND-2025-026,2025-04-11,Survei dan pemetaan,Kementerian/Lembaga,Jawa,850000000,0,75,87,12,6,88.0,7500000,0,0
+TND-2025-027,2025-04-12,Perencanaan teknis,Kementerian/Lembaga,Jawa,1425000000,4,91,81,4,17,86.8,12000000,1,1236900000
+TND-2025-028,2025-04-22,Survei dan pemetaan,Pemerintah kabupaten/kota,Sumatera,500000000,5,98,59,12,9,93.3,8500000,0,0
+TND-2025-029,2025-04-24,Pengawasan teknis,Kementerian/Lembaga,Bali dan Nusa Tenggara,1670000000,7,95,91,10,10,86.1,19500000,1,1437900000
+TND-2025-030,2025-04-24,Studi dan kajian,Kementerian/Lembaga,Jawa,420000000,11,98,84,12,13,86.3,6500000,1,362500000
+TND-2025-031,2025-04-27,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,330000000,4,82,70,8,5,90.1,4500000,1,297300000
+TND-2025-032,2025-05-05,Pengawasan teknis,Pemerintah kabupaten/kota,Sulawesi,1785000000,5,82,98,8,5,78.4,21500000,0,0
+TND-2025-033,2025-05-07,Studi dan kajian,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,420000000,4,75,67,8,14,96.8,9500000,0,0
+TND-2025-034,2025-05-15,Pengawasan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,950000000,3,79,78,7,13,89.6,10500000,0,0
+TND-2025-035,2025-05-17,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,1115000000,2,83,61,11,3,85.8,11000000,0,0
+TND-2025-036,2025-05-29,Konsultansi manajemen,Pemerintah provinsi,Sulawesi,535000000,8,89,72,12,9,83.7,9000000,0,0
+TND-2025-037,2025-06-03,Konsultansi manajemen,Kementerian/Lembaga,Maluku dan Papua,2315000000,2,91,73,9,16,81.4,30000000,1,1884400000
+TND-2025-038,2025-06-06,Studi dan kajian,Pemerintah provinsi,Jawa,500000000,6,86,66,2,7,85.8,7000000,0,0
+TND-2025-039,2025-06-13,Perencanaan teknis,Kementerian/Lembaga,Jawa,1865000000,6,94,65,12,19,91.0,23500000,0,0
+TND-2025-040,2025-06-15,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,325000000,10,86,87,6,7,90.5,7000000,0,0
+TND-2025-041,2025-06-16,Studi dan kajian,Pemerintah kabupaten/kota,Kalimantan,440000000,7,90,68,5,4,90.9,8000000,0,0
+TND-2025-042,2025-06-17,Pengawasan teknis,Pemerintah provinsi,Jawa,410000000,5,74,64,8,18,84.7,7500000,0,0
+TND-2025-043,2025-06-21,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,935000000,7,100,100,8,13,84.6,9000000,1,791000000
+TND-2025-044,2025-06-22,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,1045000000,4,86,80,6,19,84.3,13000000,0,0
+TND-2025-045,2025-06-28,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,590000000,8,85,74,4,17,90.7,8500000,1,535100000
+TND-2025-046,2025-06-28,Pengawasan teknis,Kementerian/Lembaga,Jawa,1045000000,7,89,83,8,22,90.9,11000000,1,949900000
+TND-2025-047,2025-07-07,Studi dan kajian,Pemerintah provinsi,Sulawesi,185000000,1,85,84,5,14,90.1,8500000,0,0
+TND-2025-048,2025-07-15,Konsultansi manajemen,Kementerian/Lembaga,Jawa,605000000,7,89,64,5,5,90.8,7500000,1,549300000
+TND-2025-049,2025-07-15,Konsultansi manajemen,Pemerintah kabupaten/kota,Sumatera,315000000,3,87,77,7,17,87.1,9000000,1,274400000
+TND-2025-050,2025-07-21,Survei dan pemetaan,Pemerintah kabupaten/kota,Maluku dan Papua,140000000,4,92,67,6,14,86.7,7500000,0,0
+TND-2025-051,2025-07-21,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,280000000,6,98,65,2,14,89.1,5000000,1,249500000
+TND-2025-052,2025-07-22,Studi dan kajian,Kementerian/Lembaga,Jawa,765000000,6,100,94,11,17,93.2,13500000,0,0
+TND-2025-053,2025-07-24,Pengawasan teknis,Kementerian/Lembaga,Jawa,1920000000,0,91,77,7,13,90.3,22500000,1,1733800000
+TND-2025-054,2025-07-24,Survei dan pemetaan,Kementerian/Lembaga,Jawa,310000000,6,85,71,6,12,89.3,7000000,0,0
+TND-2025-055,2025-07-31,Konsultansi manajemen,Kementerian/Lembaga,Jawa,555000000,0,89,87,12,19,86.6,8000000,0,0
+TND-2025-056,2025-08-02,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,475000000,0,86,54,8,12,96.1,9000000,0,0
+TND-2025-057,2025-08-05,Survei dan pemetaan,Pemerintah provinsi,Kalimantan,260000000,6,88,44,6,17,91.1,9000000,1,236900000
+TND-2025-058,2025-08-09,Perencanaan teknis,Kementerian/Lembaga,Kalimantan,2480000000,3,84,80,6,6,90.7,27500000,0,0
+TND-2025-059,2025-08-10,Perencanaan teknis,Kementerian/Lembaga,Sumatera,475000000,6,81,80,8,20,91.4,7500000,0,0
+TND-2025-060,2025-08-11,Perencanaan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,295000000,8,93,74,10,18,80.2,6000000,1,236600000
+TND-2025-061,2025-08-11,Studi dan kajian,Kementerian/Lembaga,Jawa,160000000,4,88,56,4,17,91.9,6500000,0,0
+TND-2025-062,2025-08-17,Konsultansi manajemen,Pemerintah kabupaten/kota,Kalimantan,550000000,9,99,56,8,5,88.0,7000000,1,484000000
+TND-2025-063,2025-09-01,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1760000000,7,91,84,9,18,92.1,23000000,0,0
+TND-2025-064,2025-09-04,Pengawasan teknis,Kementerian/Lembaga,Sumatera,1045000000,7,100,69,11,13,79.2,14500000,0,0
+TND-2025-065,2025-09-05,Perencanaan teknis,Kementerian/Lembaga,Jawa,305000000,6,93,77,4,14,95.7,7000000,0,0
+TND-2025-066,2025-09-07,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,335000000,6,100,81,7,17,85.3,8000000,1,285800000
+TND-2025-067,2025-09-07,Konsultansi manajemen,Pemerintah kabupaten/kota,Jawa,930000000,8,100,73,5,10,91.4,12000000,1,850000000
+TND-2025-068,2025-09-14,Studi dan kajian,Pemerintah kabupaten/kota,Sulawesi,375000000,10,84,79,9,10,93.0,7500000,1,348800000
+TND-2025-069,2025-09-15,Konsultansi manajemen,Pemerintah kabupaten/kota,Maluku dan Papua,340000000,4,84,93,12,9,89.6,7000000,0,0
+TND-2025-070,2025-09-16,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,100000000,2,72,63,5,20,88.7,5000000,0,0
+TND-2025-071,2025-09-26,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,380000000,5,88,54,9,18,90.0,7500000,0,0
+TND-2025-072,2025-09-26,Studi dan kajian,Pemerintah kabupaten/kota,Jawa,250000000,1,82,71,5,13,86.7,6500000,1,216800000
+TND-2025-073,2025-10-04,Perencanaan teknis,Pemerintah kabupaten/kota,Bali dan Nusa Tenggara,455000000,3,92,59,3,22,92.6,9000000,1,421300000
+TND-2025-074,2025-10-08,Survei dan pemetaan,Pemerintah provinsi,Sulawesi,495000000,5,98,62,15,16,85.2,7500000,0,0
+TND-2025-075,2025-10-14,Pengawasan teknis,Pemerintah provinsi,Jawa,1075000000,4,82,86,9,16,92.0,16000000,0,0
+TND-2025-076,2025-10-15,Konsultansi manajemen,Kementerian/Lembaga,Jawa,220000000,1,84,81,5,17,87.0,7000000,0,0
+TND-2025-077,2025-10-17,Pengawasan teknis,Kementerian/Lembaga,Sumatera,950000000,6,85,82,8,11,95.1,12500000,0,0
+TND-2025-078,2025-10-19,Perencanaan teknis,Pemerintah kabupaten/kota,Sumatera,400000000,2,74,82,7,14,91.0,10500000,0,0
+TND-2025-079,2025-10-20,Perencanaan teknis,Pemerintah provinsi,Sumatera,465000000,3,71,66,9,18,94.2,8000000,0,0
+TND-2025-080,2025-10-20,Konsultansi manajemen,Kementerian/Lembaga,Jawa,470000000,7,100,67,6,25,92.3,10000000,1,433800000
+TND-2025-081,2025-10-22,Studi dan kajian,Kementerian/Lembaga,Jawa,255000000,7,99,87,8,9,92.2,5500000,0,0
+TND-2025-082,2025-10-22,Perencanaan teknis,Pemerintah provinsi,Jawa,700000000,6,100,77,11,11,87.7,8500000,0,0
+TND-2025-083,2025-10-23,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,765000000,1,88,73,2,16,92.9,9500000,0,0
+TND-2025-084,2025-10-23,Studi dan kajian,Kementerian/Lembaga,Sumatera,505000000,9,98,72,12,13,83.4,7500000,1,421200000
+TND-2025-085,2025-11-01,Studi dan kajian,Pemerintah provinsi,Sumatera,375000000,7,84,69,9,4,97.9,8500000,0,0
+TND-2025-086,2025-11-01,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,155000000,7,97,89,8,14,81.1,6500000,1,125700000
+TND-2025-087,2025-11-05,Survei dan pemetaan,Pemerintah kabupaten/kota,Jawa,110000000,2,90,71,2,14,90.9,4500000,0,0
+TND-2025-088,2025-11-12,Konsultansi manajemen,Pemerintah provinsi,Sumatera,480000000,4,93,76,13,9,83.3,10500000,0,0
+TND-2025-089,2025-11-20,Perencanaan teknis,Pemerintah kabupaten/kota,Jawa,415000000,5,88,76,4,3,85.8,6500000,1,356100000
+TND-2025-090,2025-11-21,Perencanaan teknis,Pemerintah kabupaten/kota,Sulawesi,145000000,5,91,82,6,17,92.2,6000000,1,133700000
+TND-2025-091,2025-11-25,Survei dan pemetaan,Pemerintah provinsi,Sulawesi,235000000,5,78,93,3,10,85.9,7500000,0,0
+TND-2025-092,2025-11-30,Konsultansi manajemen,Kementerian/Lembaga,Sumatera,380000000,3,77,100,9,14,89.5,10000000,0,0
+TND-2025-093,2025-12-01,Konsultansi manajemen,Pemerintah provinsi,Sumatera,630000000,7,96,97,11,17,86.9,9500000,0,0
+TND-2025-094,2025-12-10,Pengawasan teknis,Pemerintah kabupaten/kota,Jawa,1570000000,8,94,70,9,15,90.1,18500000,0,0
+TND-2025-095,2025-12-11,Studi dan kajian,Pemerintah kabupaten/kota,Kalimantan,880000000,7,91,76,10,8,83.2,13500000,0,0
+TND-2025-096,2025-12-17,Studi dan kajian,Pemerintah provinsi,Jawa,970000000,5,93,89,8,8,87.3,11500000,1,846800000
+TND-2025-097,2025-12-20,Studi dan kajian,Kementerian/Lembaga,Jawa,1185000000,7,89,79,12,11,85.3,14000000,1,1010800000
+TND-2025-098,2025-12-24,Perencanaan teknis,Pemerintah provinsi,Jawa,535000000,7,94,75,9,14,89.5,8500000,1,478800000
+TND-2025-099,2025-12-24,Perencanaan teknis,Kementerian/Lembaga,Jawa,885000000,7,89,66,8,14,87.0,8500000,0,0
+TND-2025-100,2025-12-26,Studi dan kajian,Pemerintah kabupaten/kota,Sumatera,205000000,3,84,71,9,16,87.4,9000000,0,0
